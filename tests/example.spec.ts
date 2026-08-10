@@ -1,7 +1,7 @@
-import "expect-puppeteer";
 import { beforeAll, describe, it } from "@jest/globals";
-import { Page } from "puppeteer";
 import { StarkScan } from "@stark-ci/puppeteer";
+import "expect-puppeteer";
+import { Page } from "puppeteer";
 
 declare global {
   const page: Page;
@@ -9,7 +9,7 @@ declare global {
 
 describe("TeamSync Application", () => {
   beforeAll(async () => {
-    await page.goto("https://teamsync-stark.webflow.io/");
+    await page.goto("https://www.getstark.co/demos/teamsync/");
   });
 
   it("should have page title", async () => {

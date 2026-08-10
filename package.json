@@ -5,16 +5,21 @@
   "directories": {
     "test": "tests"
   },
+  "engines": {
+    "node": ">=24"
+  },
   "devDependencies": {
-    "@stark-ci/puppeteer": "^1.0.1",
+    "@stark-ci/puppeteer": "^2.0.0",
+    "@tsconfig/node24": "^24.0.4",
     "@types/jest": "^29.5.12",
+    "@types/node": "^24.13.3",
     "dotenv": "^16.4.5",
     "jest": "^29.7.0",
     "jest-puppeteer": "^10.0.1",
     "puppeteer": "^22.12.1",
     "puppeteer-core": "^22.12.1",
     "ts-jest": "^29.2.2",
-    "typescript": "^5.5.3"
+    "typescript": "^5.9.3"
   },
   "scripts": {
     "test": "jest"
