@@ -2,6 +2,7 @@
   "extends": "@tsconfig/node24/tsconfig.json",
   "compilerOptions": {
     "types": ["jest", "node"],
+    "isolatedModules": true,
     "forceConsistentCasingInFileNames": true
   },
   "include": ["tests/**/*.ts"]
