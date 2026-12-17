@@ -62,7 +62,7 @@ The tests in [`tests/example.spec.ts`](tests/example.spec.ts) scan the [TeamSync
 - **Focus on certain issues** with `severity` (`high`, `medium`, `low`) and `category` (such as `Accessible Names` or `Color & Contrast`). These filter the result counts, but not the Stark Score.
 - **Send results to Stark** with `sendResults`, `name` and `token`. The page's URL is sent too, so Stark can group results by page. `"errorOnFailure"` fails the test if the upload fails; use `true` to ignore upload failures.
 
-The limits in the tests are set just above the page's current number of issues, so they catch new ones. On your own site, lower them as you fix issues.
+The limits in the tests leave some room above the page's current number of issues, so a test fails only when issues build up. On your own site, set limits close to your current numbers and lower them as you fix issues.
 
 To send results from CI, store the token as a secret and expose it to the test step as the `STARK_PROJECT_TOKEN` environment variable.
 

@@ -9,7 +9,7 @@
     "node": ">=24"
   },
   "devDependencies": {
-    "@stark-lab-inc/puppeteer": "^3.2.0",
+    "@stark-lab-inc/puppeteer": "^3.2.1",
     "@tsconfig/node24": "^24.0.6",
     "@types/jest": "^30.0.0",
     "@types/node": "^24.19.5",
